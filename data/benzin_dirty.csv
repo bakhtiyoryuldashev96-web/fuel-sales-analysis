@@ -1,0 +1,151 @@
+﻿Station_ID,Station_Name,Region,Fuel_Type,Price,Fuel_Sold_Liters,Revenue,Date,Worker_Count,Rating
+1,"Zubayrov, Saidova and Nozimova",Fargona,AI-95,10900 UZS,2094 L,39503424 so‘m,2025-11-12,5,4.5
+2,Maryamova Ltd,Buxoro,AI-80,10457 UZS,4826 L,19738037 so‘m,2025-11-15,7,4.5
+3,"Mohlaroyimova, Osiyeva and Zahroyeva",Buxoro,AI-95,13829 UZS,2152 L,13392701 so‘m,2025-11-30,5,
+4,Laylova Inc,Toshkent,AI-95,11098 UZS,4389 L,18917951 so‘m,2025-10-26,6,4.0
+5,"Mustafayev, Mursalinaeva and Fuzaylov",Fargona,Gas,10161 UZS,934 L,19253408 so‘m,2026-02-18, 8 ,4.5
+6,Muhammadyusupov PLC,Namangan,Gas,11171 UZS,1301 L,39557337 so‘m,2026-02-05, 8 ,4.5
+7,"Zinnurova, Ominova and Doniyorov",Andijon,AI-80,10558 UZS,4686 L,25647742 so‘m,2025-11-26,7,4.0
+8,"Alinurov, Doniyorov and Xolidov",Namangan,AI-80,12553 UZS,1132 L,14256461 so‘m,2026-01-19, 8 ,5 
+9,"Ansorova, Munisayeva and Aliyev",Namangan,AI-92,12671 UZS,2872 L,7144521 so‘m,2026-03-28,5,4.0
+10,Muhammadsodiqov-Asadov,Fargona,AI-92,10312 UZS,4379 L,17211769 so‘m,2025-12-05,7,4.0
+11,Sabrinova PLC,Namangan,AI-80,11842 UZS,2649 L,25478327 so‘m,2026-01-14,7,4.0
+12,Milanova Group,Namangan,Gas,9006 UZS,1779 L,38101856 so‘m,2026-02-04,5,3.5
+13,"Saidova, Diyorayeva and Bibisorayeva",Samarqand,AI-92,13747 UZS,1586 L,45961328 so‘m,2026-03-15,6,5 
+14,Amirov LLC,Samarqand,AI-80,12103 UZS,4893 L,24951037 so‘m,2026-01-14,6,
+15,"Zubayrov, Sevarova and Sarvarov",Toshkent,Gas,10745 UZS,1128 L,49452220 so‘m,2025-10-20,,3.5
+16,Gabriyelov Inc,Namangan,Diesel,12339 UZS,4651 L,28264104 so‘m,2026-01-09,6,4.5
+17,Kumushova PLC,Samarqand,AI-92,13842 UZS,3013 L,23029439 so‘m,2026-04-03, 8 ,4.0
+18,"Asilayeva, Sabrinova and Shahinova",Samarqand,Diesel,9986 UZS,1126 L,41300814 so‘m,2026-01-06,6,4.5
+19,Ulug‘bekov-Farizayeva,Buxoro,Diesel,11183 UZS,4691 L,11299682 so‘m,2026-03-06, 8 ,3.5
+20,Muhammadamirov-Bilolov,Toshkent,AI-95,12973 UZS,3387 L,38747337 so‘m,2026-03-24,7,5 
+21,Safinayeva-Isfandiyorov,Fargona,Gas,12502 UZS,4322 L,49169261 so‘m,2026-01-09,6,4.5
+22,Yasinov-Shukronova,Toshkent,Diesel,11658 UZS,4106 L,31662961 so‘m,2026-01-17,,3.5
+23,"Shukronova, Azizova and Yasminova",Toshkent,Diesel,10129 UZS,1287 L,19528928 so‘m,2025-10-29,7,5 
+24,Abdumalikov Ltd,Namangan,Diesel,13360 UZS,4335 L,27761569 so‘m,2026-03-31, 8 ,
+25,Murodov-Muizzova,Buxoro,Diesel,13595 UZS,3897 L,28597916 so‘m,2026-04-02,7,4.0
+26,Durdonova and Sons,Toshkent,Diesel,10810 UZS,4809 L,8096277 so‘m,2026-04-17,7,5 
+27,"Dovudov, Hadichayeva and Bilolov",Samarqand,AI-92,11064 UZS,3310 L,44549913 so‘m,2025-10-19,,4.5
+28,Habibova Group,Buxoro,AI-92,13426 UZS,3224 L,11207087 so‘m,2025-11-11,,4.5
+29,"Akobirov, Nurmuhammadov and Sevarova",Samarqand,Diesel,9687 UZS,846 L,45399495 so‘m,2026-02-17,7,4.0
+30,Mumtozova-Sevarova,Buxoro,Gas,12301 UZS,2705 L,23192818 so‘m,2025-11-14,7,3.5
+31,Mironshohov Group,Andijon,AI-80,12653 UZS,702 L,24864051 so‘m,2025-11-29, 8 ,5 
+32,Ja’farov-Muhammadaliyev,Samarqand,Diesel,10570 UZS,3917 L,14019370 so‘m,2025-12-27, 8 ,
+33,"Humayrova, Zakariyoev and Aminova",Toshkent,AI-92,12704 UZS,1237 L,37490314 so‘m,2025-12-17,6,4.5
+34,Amirov PLC,Buxoro,Diesel,9918 UZS,4682 L,20847942 so‘m,2026-03-14, 8 ,
+35,Mohinurova-Abdullohov,Andijon,Diesel,12497 UZS,2001 L,28234120 so‘m,2025-11-29,7,
+36,"Muhammadumarov, Aylinova and Saddamov",Andijon,AI-80,11965 UZS,2282 L,29137700 so‘m,2025-11-05,6,4.0
+37,Muhammadaliyev-Maryamova,Namangan,Gas,11768 UZS,1215 L,33612497 so‘m,2025-12-04,7,
+38,Aylinova-Jamshidov,Andijon,Diesel,12272 UZS,2018 L,7855380 so‘m,2026-04-11,5,3.5
+39,Mehrimohova-Jahongirov,Toshkent,AI-80,10144 UZS,4850 L,31176399 so‘m,2026-04-05,,5 
+40,Iymonova Ltd,Toshkent,AI-80,12670 UZS,1546 L,12715846 so‘m,2026-02-20,,4.5
+41,Asmanova LLC,Andijon,AI-92,12973 UZS,3173 L,10961635 so‘m,2026-02-26, 8 ,4.0
+42,"Mahmudov, Ahmadov and Farizov",Namangan,AI-92,11410 UZS,4957 L,35538581 so‘m,2026-04-04,6,4.0
+43,Solihayeva-Bilolov,Buxoro,Diesel,12148 UZS,2699 L,10960531 so‘m,2026-01-18, 8 ,5 
+44,"Shahinova, Mehrimohova and Dildorova",Fargona,Diesel,11281 UZS,1156 L,12778551 so‘m,2025-11-18,6,4.5
+45,"Afruzova, Shohjahonov and Imronov",Toshkent,Diesel,11636 UZS,752 L,30215884 so‘m,2026-04-11,,
+46,"Zahroyeva, Nozimova and Fuzaylov",Andijon,AI-92,13450 UZS,3497 L,32156857 so‘m,2026-02-22,7,5 
+47,"Bilolov, Habibov and Sumayyeva",Andijon,AI-95,11815 UZS,2959 L,21820315 so‘m,2025-12-29,,
+48,"Rayhonova, Amirayeva and Laylova",Fargona,AI-92,13873 UZS,3042 L,20705900 so‘m,2025-11-22, 8 ,
+49,Rayhonova-Abubakrov,Namangan,Gas,10202 UZS,3149 L,35062273 so‘m,2026-01-30,5,3.5
+50,Zaynabova Ltd,Fargona,AI-80,11089 UZS,3579 L,45790485 so‘m,2025-10-19, 8 ,
+51,Abbosov-Ibrohimov,Fargona,AI-80,9308 UZS,669 L,9302517 so‘m,2025-10-30,,3.5
+52,Mursalinaeva LLC,Fargona,Diesel,10462 UZS,3932 L,47671686 so‘m,2025-11-11,6,4.0
+53,Samirov-Muzdalifayeva,Buxoro,AI-92,11744 UZS,3119 L,13200061 so‘m,2025-11-20,7,3.5
+54,"Ahmadov, Milanova and Doniyorov",Toshkent,AI-80,12932 UZS,4111 L,23247095 so‘m,2026-02-14,5,3.5
+55,"Akobirov, Humoyunov and Usmonov",Samarqand,Diesel,9103 UZS,4154 L,45377040 so‘m,2025-11-14,,5 
+56,Habibov-Hasanov,Andijon,Gas,10645 UZS,2481 L,5480701 so‘m,2025-11-05,6,3.5
+57,"Maryamova, Gabriyelov and Muxlisayeva",Andijon,AI-80,13832 UZS,4212 L,46643499 so‘m,2025-12-03, 8 ,5 
+58,Asadov-Milanova,Andijon,AI-95,12360 UZS,2278 L,18730272 so‘m,2026-03-09,6,4.5
+59,"Farangizova, Asmiraeva and Dalerov",Toshkent,AI-92,9804 UZS,2797 L,26166585 so‘m,2025-11-19,5,4.5
+60,"Shukronova, E’zozova and Boburov",Andijon,Diesel,12414 UZS,1804 L,6656322 so‘m,2025-11-05,,3.5
+61,Ruqiyayeva-Sadiyeva,Fargona,AI-92,9117 UZS,4198 L,35615679 so‘m,2025-10-19,6,
+62,Muhammadov Group,Andijon,AI-92,10012 UZS,3388 L,23827718 so‘m,2026-03-26,5,3.5
+63,Munisayeva PLC,Samarqand,AI-95,12819 UZS,3033 L,16205130 so‘m,2025-12-18,5,3.5
+64,Anisayeva and Sons,Samarqand,AI-92,13227 UZS,2463 L,19615120 so‘m,2026-01-05,7,5 
+65,Jasminova-Anvarov,Fargona,AI-95,11957 UZS,3457 L,12872935 so‘m,2025-10-29, 8 ,5 
+66,Shukronova-Munisayeva,Namangan,Gas,11081 UZS,4542 L,38204109 so‘m,2026-04-08, 8 ,4.0
+67,Sanjarov Ltd,Fargona,AI-80,11328 UZS,1846 L,21857059 so‘m,2026-02-10,,4.5
+68,Dunyoeva Ltd,Andijon,AI-95,11325 UZS,2928 L,20042054 so‘m,2026-03-13, 8 ,
+69,Malikova PLC,Namangan,Diesel,9817 UZS,1520 L,10334764 so‘m,2026-03-29,,4.5
+70,Alzinova-Abdurahmonov,Samarqand,AI-92,13010 UZS,1228 L,46139962 so‘m,2026-03-18, 8 ,4.5
+71,"Javohirov, Maryamova and Yunusov",Toshkent,AI-92,13613 UZS,2435 L,47090974 so‘m,2026-01-29,7,
+72,Farizov-Zayidov,Buxoro,Gas,10372 UZS,1298 L,9203080 so‘m,2025-12-11,,5 
+73,Sakinayeva Group,Andijon,AI-80,11241 UZS,4924 L,21859724 so‘m,2026-02-27,5,3.5
+74,Muhammadaliyev-Durdonova,Toshkent,AI-80,9469 UZS,2665 L,38559696 so‘m,2026-03-20,6,5 
+75,"Yasminova, Mustafayev and Rayyonova",Samarqand,AI-95,12157 UZS,2264 L,9500328 so‘m,2026-01-05, 8 ,5 
+76,Sanjarov PLC,Samarqand,Diesel,12004 UZS,4824 L,36295044 so‘m,2026-02-13,5,5 
+77,Mohinurova Group,Samarqand,AI-80,10535 UZS,2869 L,30576567 so‘m,2025-12-12,6,5 
+78,"Zinnurova, Oyshayeva and Sevinchova",Namangan,Gas,9633 UZS,4790 L,15861498 so‘m,2026-01-27, 8 ,
+79,Farhodov-Akmalov,Namangan,Gas,12362 UZS,2602 L,11125022 so‘m,2025-11-10,5,5 
+80,Abduboriyov-Zarinova,Samarqand,AI-95,13460 UZS,2009 L,41910021 so‘m,2025-12-13,7,5 
+81,Asmiraeva Inc,Namangan,AI-80,13130 UZS,2158 L,25286981 so‘m,2026-02-23,7,3.5
+82,"Shahinova, Kamronov and Shohruxov",Andijon,AI-95,13181 UZS,3460 L,7733919 so‘m,2026-03-12, 8 ,3.5
+83,Milanova Inc,Fargona,Gas,13751 UZS,3185 L,6425890 so‘m,2025-12-23, 8 ,5 
+84,Muhammadaminov-Maryamova,Namangan,Diesel,9017 UZS,2822 L,5704883 so‘m,2025-11-09, 8 ,4.5
+85,"Mironshohov, Halidov and Muslimaeva",Buxoro,Gas,12756 UZS,3440 L,17330243 so‘m,2025-12-19, 8 ,4.0
+86,Dilnozova-E’zozova,Samarqand,AI-95,12679 UZS,2625 L,44944618 so‘m,2026-01-03,6,4.5
+87,Saminova-Muhammadazizov,Andijon,Diesel,9278 UZS,4497 L,12464468 so‘m,2026-02-21,5,5 
+88,Kumushova and Sons,Samarqand,Diesel,12528 UZS,2366 L,35494455 so‘m,2025-10-26,7,3.5
+89,Milanova-Bilolov,Buxoro,Gas,13584 UZS,4878 L,5001042 so‘m,2026-03-22, 8 ,5 
+90,"Muhammadyasinov, Mumtozova and Usmonov",Toshkent,AI-92,9684 UZS,2950 L,43398430 so‘m,2025-10-30, 8 ,4.0
+91,Muslimov-Kumushova,Buxoro,Diesel,9071 UZS,4840 L,31665252 so‘m,2026-03-13,6,
+92,Muzdalifayeva-Asmanova,Buxoro,AI-92,9062 UZS,822 L,20903675 so‘m,2026-02-20,7,4.0
+93,Muhammadazizov LLC,Toshkent,AI-95,10976 UZS,3408 L,32812397 so‘m,2025-10-30,6,5 
+94,"Kumushova, Saidov and Imronov",Andijon,Gas,13503 UZS,3069 L,10260042 so‘m,2026-01-25, 8 ,5 
+95,Zinnurova-Behruzov,Namangan,AI-92,9320 UZS,709 L,9185487 so‘m,2025-12-04,6,5 
+96,Muhammadsodiqov-Jasminova,Namangan,Gas,9055 UZS,4993 L,49520080 so‘m,2025-12-14, 8 ,
+97,"Fuzaylov, Osiyeva and Sardorov",Namangan,AI-92,12446 UZS,1424 L,26398636 so‘m,2025-12-31,7,
+98,Ulug‘bekov-Kamronov,Buxoro,AI-80,13323 UZS,4190 L,35156821 so‘m,2026-04-05,,3.5
+99,Mironov-Imronov,Samarqand,AI-95,12579 UZS,2790 L,26399777 so‘m,2026-01-07,6,3.5
+100,"Xolidov, Amirov and Miranov",Fargona,AI-92,11008 UZS,3346 L,28822641 so‘m,2025-12-20,,4.0
+101,Munisayeva-Asmanova,Andijon,Diesel,11864 UZS,1810 L,26694677 so‘m,2026-03-24, 8 ,4.0
+102,"Saminova, Muhammadaliyev and Mohlaroyimova",Namangan,Diesel,12733 UZS,3398 L,17964561 so‘m,2026-03-14,6,
+103,Habibov-Zubayrov,Samarqand,Diesel,11058 UZS,1847 L,34643188 so‘m,2025-12-20,7,4.5
+104,"Jasminova, Nozimova and Abdurahmonov",Namangan,AI-95,10550 UZS,3462 L,45790654 so‘m,2025-11-29,5,
+105,"Dunyoeva, Nuriyeva and Diyorayeva",Andijon,AI-92,9901 UZS,2753 L,7404496 so‘m,2025-11-28,5,5 
+106,"Shahinova, Muhsinova and Saminova",Andijon,Diesel,10972 UZS,4286 L,35143152 so‘m,2026-04-12,6,4.5
+107,Usmonov Group,Andijon,Diesel,13245 UZS,3092 L,27601081 so‘m,2026-03-30,,3.5
+108,Afruzova LLC,Samarqand,Gas,9256 UZS,1849 L,19127473 so‘m,2026-04-14,6,4.0
+109,"Rumaysayeva, Muhammadsolihov and Zaynabova",Andijon,AI-80,12751 UZS,2234 L,25399457 so‘m,2026-01-08,6,5 
+110,"Shukronova, Mubinova and Iforayeva",Andijon,Diesel,12931 UZS,2188 L,32546151 so‘m,2026-02-08,5,4.5
+111,"Saidov, Abdurahmonov and Sakinayeva",Andijon,Diesel,9484 UZS,857 L,46271794 so‘m,2026-03-12, 8 ,4.5
+112,Ominova-Mushtariyeva,Samarqand,AI-95,9414 UZS,1477 L,14581390 so‘m,2025-12-07, 8 ,4.0
+113,Zakariyoev and Sons,Toshkent,Diesel,10372 UZS,1673 L,34654877 so‘m,2025-10-30, 8 ,4.5
+114,"Muhammadazizov, Abdulhamidov and Muhammadov",Fargona,AI-92,9464 UZS,2702 L,27052105 so‘m,2026-02-01,7,5 
+115,Samirova and Sons,Fargona,AI-92,13442 UZS,3975 L,14353569 so‘m,2026-04-14,7,4.5
+116,"Roziyayeva, Muhammadaliyev and Mohlaroyimova",Samarqand,AI-92,10999 UZS,2845 L,36428250 so‘m,2026-02-15,5,
+117,"Muxlisayeva, Xolidov and Yasinov",Toshkent,Diesel,9301 UZS,2058 L,17409819 so‘m,2025-11-10, 8 ,4.0
+118,Dunyoeva and Sons,Fargona,Diesel,9158 UZS,664 L,31919503 so‘m,2025-11-02,,4.0
+119,"Mustafayev, Salohiddinov and Samandarov",Samarqand,Diesel,12513 UZS,2794 L,8032609 so‘m,2026-03-01,,4.5
+120,Rayhonova-Shohjahonov,Namangan,AI-80,12279 UZS,4405 L,35135784 so‘m,2026-02-27,7,
+121,Aliyev-Temirov,Buxoro,Diesel,12916 UZS,3463 L,8466791 so‘m,2026-04-07,6,
+122,"Habibova, Asilayeva and Zinnurova",Namangan,AI-80,10105 UZS,875 L,29608608 so‘m,2025-10-25,7,5 
+123,Muhammadsolihov Ltd,Andijon,AI-80,10245 UZS,3545 L,29588749 so‘m,2026-04-06,,5 
+124,Sevarova-Yasminova,Namangan,AI-80,12774 UZS,3125 L,32685033 so‘m,2025-11-03,5,4.0
+125,"Mehrimohova, Mumtozova and Diyorayeva",Namangan,AI-80,11320 UZS,2349 L,45768739 so‘m,2026-04-11,7,4.5
+126,Zayidov Inc,Andijon,AI-95,10961 UZS,2117 L,22014998 so‘m,2025-12-12,,5 
+127,"Abbosov, Humoyunov and Charosova",Buxoro,Gas,13816 UZS,838 L,26178166 so‘m,2025-11-08,6,
+128,"Jasminova, Madinaeva and Temirov",Fargona,AI-92,12681 UZS,2074 L,32190870 so‘m,2025-10-27,6,4.5
+129,Xolidov LLC,Samarqand,AI-95,10159 UZS,4274 L,10489771 so‘m,2025-12-07,,3.5
+130,Habibov-Malikova,Namangan,AI-80,10726 UZS,2873 L,47539967 so‘m,2025-10-21,,4.0
+131,Mironov Inc,Fargona,AI-80,12444 UZS,4730 L,21116243 so‘m,2026-02-26,6,4.5
+132,Ulug‘bekov PLC,Namangan,Gas,12673 UZS,4742 L,36203059 so‘m,2026-01-13,5,5 
+133,"Isfandiyorov, Gabriyelov and Hadijayeva",Namangan,AI-80,11107 UZS,1980 L,49263283 so‘m,2025-12-02,7,4.5
+134,Muhammadsodiqov-Muhammadayubov,Toshkent,AI-95,9493 UZS,935 L,17202030 so‘m,2026-02-19,7,3.5
+135,"Rayhonova, Anisayeva and Xolidov",Fargona,AI-92,11072 UZS,1816 L,13713722 so‘m,2026-01-03,7,5 
+136,Safiyeva Group,Buxoro,AI-80,9216 UZS,4150 L,38587160 so‘m,2026-03-01,,4.0
+137,Gabriyelov-Abrorov,Fargona,Gas,10003 UZS,3495 L,29067394 so‘m,2026-02-12,7,
+138,"Nuriyeva, Jalolov and Samandarov",Toshkent,AI-80,11808 UZS,2874 L,27229299 so‘m,2025-12-10,5,4.0
+139,Farzonova-Munisayeva,Andijon,AI-80,13073 UZS,2458 L,39375072 so‘m,2026-03-18,7,4.5
+140,Habibov-Habibova,Namangan,AI-95,9481 UZS,3911 L,24377800 so‘m,2026-02-24,5,
+141,"Ruqiyayeva, Akmalov and Habibov",Samarqand,Gas,13666 UZS,4500 L,30938635 so‘m,2025-11-28,6,3.5
+142,"Solihayeva, Sarvarov and Yasminova",Buxoro,AI-95,13921 UZS,3798 L,18404262 so‘m,2026-01-01,7,3.5
+143,Samandarov Ltd,Buxoro,AI-80,13105 UZS,3828 L,30882227 so‘m,2025-11-09, 8 ,
+144,Hasanov Ltd,Buxoro,Diesel,11412 UZS,2603 L,21875223 so‘m,2026-02-24,6,4.5
+145,Rayhonova-Dilnurova,Fargona,AI-80,9537 UZS,3372 L,25592779 so‘m,2025-12-02,5,4.5
+146,Mohlaroyimova PLC,Andijon,AI-80,9099 UZS,741 L,47517629 so‘m,2026-02-23,,
+147,Samiyeva-Dalerov,Namangan,AI-80,12024 UZS,4319 L,23948596 so‘m,2025-12-04,,5 
+148,Munisayeva PLC,Fargona,AI-80,13258 UZS,2423 L,34836673 so‘m,2026-01-03,7,
+149,"Iymonova, Imonova and Umarov",Fargona,Gas,11793 UZS,2056 L,47933608 so‘m,2026-04-01,6,5 
+150,Zinnurova PLC,Namangan,Diesel,10857 UZS,3637 L,11681004 so‘m,2026-02-21,7,3.5
